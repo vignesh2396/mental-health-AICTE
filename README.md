@@ -84,6 +84,7 @@ mental-health-agent/
 ├── requirements.txt    # Python dependencies
 ├── .env                # IBM credentials (not committed)
 ├── .env.example        # Template for credentials
+├── LICENSE             # MIT License
 └── README.md           # This file
 ```
 
@@ -94,6 +95,12 @@ mental-health-agent/
 Serenity is an **AI wellness educator** — it is not a licensed therapist, psychologist, or medical professional.
 It does **not** diagnose or treat mental health conditions.
 Always consult a qualified mental health professional for clinical guidance.
+
+---
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
